@@ -2,8 +2,8 @@
   "name": "Replay Viewer",
   "author": "cwcinc",
   "id": "replayviewer",
-  "description": "Allows loading of external replay codes to view in-game on tracks.",
+  "description": "Allows loading of external replay codes to view in-game on tracks. (patched 1.0.1: nickname KJSAGE)",
   "latest": {
-    "0.6.3": "1.0.0"
+    "0.6.3": "1.0.1"
   }
 }
